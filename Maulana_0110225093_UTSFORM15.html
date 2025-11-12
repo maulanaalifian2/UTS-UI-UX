@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Registrasi Tempat Rekreasi Wisata</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        fieldset {
+            width: 600px;
+            border: 2px solid black;
+            padding: 20px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+            margin-bottom: 10px;
+            vertical-align: top;
+        }
+        input[type="text"], input[type="email"], textarea, select {
+            width: 400px;
+            padding: 5px;
+            box-sizing: border-box;
+        }
+        textarea {
+            height: 80px;
+        }
+        .button-container {
+            margin-top: 20px;
+            text-align: left;
+        }
+        input[type="submit"], input[type="reset"] {
+            padding: 5px 15px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <form>
+        <fieldset>
+            <legend>Form Registrasi Tempat Rekreasi Wisata</legend>
+
+            <label>Nama Tempat Wisata :</label>
+            <input type="text" name="nama"><br>
+
+            <label>Jenis Wisata :</label>
+            <select name="jenis">
+                <option value="taman">Taman</option>
+                <option value="pantai">Pantai</option>
+                <option value="gunung">Gunung</option>
+                <option value="sejarah">Museum</option>
+            </select><br>
+
+            <label>Deskripsi Wisata :</label>
+            <textarea name="deskripsi"></textarea><br>
+
+            <label>Kontak Person :</label>
+            <input type="text" name="kontak"><br>
+
+            <label>No HP/Telpon :</label>
+            <input type="text" name="telpon"><br>
+
+            <label>Email :</label>
+            <input type="email" name="email"><br>
+
+            <label>Alamat Web :</label>
+            <input type="text" name="web" value="http://"><br>
+
+            <label>Alamat Lengkap :</label>
+            <input type="text" name="alamat"><br>
+
+            <label>Latitude,Longitude :</label>
+            <input type="text" name="koordinat"><br>
+
+            <div class="button-container">
+                <input type="submit" value="Daftar">
+                <input type="reset" value="Batal">
+            </div>
+
+        </fieldset>
+    </form>
+
+</body>
+</html>
